@@ -1,0 +1,6 @@
+{
+  "name": "Lava Thru - Lava Rápido",
+  "description": "Lava Thru - Lava Rápido em Maringá (Av. Colombo, 2858 - Zona 07). Carro impecável sempre com atendimento ágil, galeria de fotos e contato direto via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
